@@ -3,7 +3,7 @@ title: "Chernosov Vyacheslav Denisovich"
 first_name: "Vyacheslav Denisovich"
 last_name: "Chernosov"
 superuser: false
-role: "Position to be confirmed"
+role: ""
 bio: "Profile information will be added."
 interests:
   - "Research interests to be confirmed"
